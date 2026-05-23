@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Awesome Gizmo Prototype</title>
+  </head>
+  <body>
+    <canvas id="scene"></canvas>
+    <main class="hud">
+      <p class="eyebrow">OSG-bound transform gizmo</p>
+      <h1>Glassline Manipulator</h1>
+      <p>
+        Blender-authored visual handles, runtime-owned picking math. Hover a
+        handle, drag arrows to translate, drag rings to rotate.
+      </p>
+      <dl>
+        <div><dt>Mode</dt><dd id="mode">idle</dd></div>
+        <div><dt>Handle</dt><dd id="handle">none</dd></div>
+        <div><dt>Location</dt><dd id="location">0, 0, 0</dd></div>
+        <div><dt>Rotation</dt><dd id="rotation">0, 0, 0</dd></div>
+      </dl>
+    </main>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

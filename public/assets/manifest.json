@@ -1,0 +1,41 @@
+{
+  "default": "gizmo-v3-blender-like-r5.glb",
+  "assets": [
+    {
+      "id": "v3-blender-like-r5",
+      "file": "gizmo-v3-blender-like-r5.glb",
+      "name": "V3 Blender-like No-scale R5",
+      "notes": "R4 layout with rotate_z arc rotated 90 degrees counterclockwise around translate_z."
+    },
+    {
+      "id": "v3-blender-like-r4",
+      "file": "gizmo-v3-blender-like-r4.glb",
+      "name": "V3 Blender-like No-scale R4",
+      "notes": "R3 layout with the red X rotation arc flipped to the expected side."
+    },
+    {
+      "id": "v3-blender-like-r3",
+      "file": "gizmo-v3-blender-like-r3.glb",
+      "name": "V3 Blender-like No-scale R3",
+      "notes": "Rotation arcs shortened to about one third of a circle and placed opposite the positive translation axes."
+    },
+    {
+      "id": "v3-blender-like-r2",
+      "file": "gizmo-v3-blender-like-r2.glb",
+      "name": "V3 Blender-like No-scale R2",
+      "notes": "Unified arrow tips, no neutral outer ring, rotation arcs leave gaps near positive translation axes."
+    },
+    {
+      "id": "v3-blender-like-r1",
+      "file": "gizmo-v3-blender-like-r1.glb",
+      "name": "V3 Blender-like No-scale R1",
+      "notes": "First Blender-like draft with mixed cube/cone tips and neutral view ring."
+    },
+    {
+      "id": "v2-aero",
+      "file": "gizmo-v2-aero.glb",
+      "name": "V2 Aerospace Instrument",
+      "notes": "Short satin arrows, quiet arc rings, glass corner plane handles."
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "name": "awesome-gizmo",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "vite build",
+    "preview": "vite preview --host 127.0.0.1",
+    "asset:gizmo": "\"D:\\Softwares\\Blender5.1\\blender.exe\" --background --python tools/create_gizmo_asset.py",
+    "asset:gizmo:v3": "\"D:\\Softwares\\Blender5.1\\blender.exe\" --background --python tools/create_blender_like_gizmo_asset.py"
+  },
+  "dependencies": {
+    "@vitejs/plugin-basic-ssl": "^2.1.0",
+    "vite": "^7.1.0",
+    "three": "^0.181.0"
+  },
+  "devDependencies": {}
+}
