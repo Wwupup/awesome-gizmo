@@ -1,0 +1,157 @@
+@import url("https://fonts.googleapis.com/css2?family=Archivo+Black&family=Space+Grotesk:wght@400;600;700&display=swap");
+
+:root {
+  color-scheme: dark;
+  --panel: rgba(17, 22, 30, 0.78);
+  --ink: #f5f0e8;
+  --muted: #aeb8c5;
+  --line: rgba(255, 211, 147, 0.24);
+  --accent: #f1b15d;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  overflow: hidden;
+  color: var(--ink);
+  font-family: "Space Grotesk", sans-serif;
+  background:
+    radial-gradient(circle at 70% 20%, rgba(213, 128, 52, 0.16), transparent 30rem),
+    radial-gradient(circle at 18% 22%, rgba(74, 142, 185, 0.16), transparent 24rem),
+    linear-gradient(145deg, #0e131b, #141923 58%, #090d13);
+}
+
+#scene {
+  position: fixed;
+  inset: 0;
+  width: 100vw;
+  height: 100vh;
+}
+
+.panel {
+  position: fixed;
+  right: clamp(1rem, 3vw, 3rem);
+  top: clamp(1rem, 4vw, 3rem);
+  width: min(27rem, calc(100vw - 2rem));
+  padding: 1.2rem;
+  border: 1px solid var(--line);
+  border-radius: 1.2rem;
+  background: linear-gradient(150deg, rgba(28, 34, 45, 0.86), var(--panel));
+  box-shadow: 0 1.5rem 4rem rgba(0, 0, 0, 0.42), inset 0 1px rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(18px);
+}
+
+.eyebrow {
+  margin: 0 0 0.45rem;
+  color: var(--accent);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+h1 {
+  margin: 0 0 1rem;
+  font-family: "Archivo Black", sans-serif;
+  font-size: clamp(1.6rem, 4vw, 2.55rem);
+  line-height: 0.96;
+}
+
+label {
+  display: grid;
+  gap: 0.35rem;
+  color: var(--muted);
+  font-size: 0.82rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+select,
+button {
+  border: 1px solid rgba(255, 255, 255, 0.13);
+  border-radius: 0.8rem;
+  color: var(--ink);
+  background: rgba(255, 255, 255, 0.07);
+  font: inherit;
+}
+
+select {
+  width: 100%;
+  padding: 0.72rem 0.8rem;
+}
+
+button {
+  padding: 0.68rem 0.85rem;
+  cursor: pointer;
+}
+
+button[aria-pressed="true"] {
+  border-color: rgba(241, 177, 93, 0.6);
+  background: rgba(241, 177, 93, 0.16);
+}
+
+.actions {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.65rem;
+  margin: 0.85rem 0 1rem;
+}
+
+dl {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.65rem;
+  margin: 0;
+}
+
+dl div {
+  min-width: 0;
+  padding: 0.65rem;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 0.75rem;
+  background: rgba(255, 255, 255, 0.04);
+}
+
+dt {
+  color: #7d8998;
+  font-size: 0.68rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+dd {
+  margin: 0.18rem 0 0;
+  overflow-wrap: anywhere;
+  color: #fff9ef;
+  font-size: 0.92rem;
+}
+
+.notes,
+.hint {
+  color: var(--muted);
+  line-height: 1.45;
+}
+
+.notes {
+  margin: 1rem 0 0.45rem;
+}
+
+.hint {
+  margin: 0;
+  font-size: 0.86rem;
+}
+
+@media (max-width: 760px) {
+  .panel {
+    inset: auto 1rem 1rem;
+  }
+
+  dl {
+    grid-template-columns: 1fr;
+  }
+}

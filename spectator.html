@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Spectator Placeholder Preview</title>
+  </head>
+  <body>
+    <canvas id="scene"></canvas>
+    <aside class="panel">
+      <p class="eyebrow">Spectator placeholder</p>
+      <h1>Steampunk Explorer LOD Preview</h1>
+      <label>
+        Model
+        <select id="model-select"></select>
+      </label>
+      <div class="actions">
+        <button id="frame-button" type="button">Frame</button>
+        <button id="rotate-button" type="button" aria-pressed="true">Auto Rotate</button>
+      </div>
+      <dl>
+        <div><dt>File</dt><dd id="file">-</dd></div>
+        <div><dt>Size</dt><dd id="size">-</dd></div>
+        <div><dt>Triangles</dt><dd id="triangles">-</dd></div>
+        <div><dt>Bounds</dt><dd id="bounds">-</dd></div>
+      </dl>
+      <p id="notes" class="notes"></p>
+      <p class="hint">Use mouse to orbit. Wheel to zoom. The proxy version is recommended for OSG spectator position markers.</p>
+    </aside>
+    <script type="module" src="/src/spectator.js"></script>
+  </body>
+</html>

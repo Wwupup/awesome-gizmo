@@ -46,11 +46,13 @@ V3 R5 keeps R4 and rotates only the blue Z rotation arc 90 degrees counterclockw
 
 - `tools/create_gizmo_asset.py`: Generates the gizmo mesh in Blender and exports `public/assets/gizmo.glb`.
 - `tools/create_blender_like_gizmo_asset.py`: Generates the V3 Blender-like no-scale gizmo.
+- `tools/simplify_glb_for_placeholder.py`: Simplifies high-poly GLB assets into placeholder variants.
 - `public/assets/*.glb`: Versioned GLB assets with visual handles and hidden pick proxy meshes.
 - `public/assets/manifest.json`: Asset catalog for comparing iterations.
 - `src/main.js`: Three.js interaction preview.
 - `scripts/check_blender_mcp_env.py`: Checks Blender MCP environment health.
 - `docs/blender_mcp_gizmo_plan.md`: Design and environment notes.
+- `docs/osg_gizmo_integration.md`: Final OSG integration guide.
 
 ## Run The Preview
 
@@ -65,6 +67,14 @@ To view a specific version:
 
 ```text
 http://127.0.0.1:5173/?asset=gizmo-v3-blender-like-r5.glb
+```
+
+To preview spectator placeholder LODs:
+
+```text
+http://127.0.0.1:5173/spectator.html
+http://127.0.0.1:5173/spectator.html?lod=proxy
+http://127.0.0.1:5173/spectator.html?lod=low
 ```
 
 Controls:
@@ -98,6 +108,30 @@ npm run asset:gizmo:v3
 
 ```powershell
 python scripts/check_blender_mcp_env.py --deep
+```
+
+## Spectator Placeholder Model
+
+The original `Meshy_AI_Steampunk_Explorer_0523120712_texture.glb` is about
+`45.7 MB` and roughly `488k` triangles, which is too heavy for a spectator
+position marker.
+
+Generated simplified variants:
+
+- `Meshy_AI_Steampunk_Explorer_0523120712_texture_proxy.glb`: about `26.9k` triangles, `1.16 MB`, recommended for spectator placeholders.
+- `Meshy_AI_Steampunk_Explorer_0523120712_texture_low.glb`: about `78.2k` triangles, `3.26 MB`, useful if the camera gets closer.
+- `Meshy_AI_Steampunk_Explorer_0523120712_texture_medium.glb`: about `171k` triangles, `6.15 MB`, higher quality fallback.
+
+Regenerate all variants:
+
+```powershell
+& 'D:\Softwares\Blender5.1\blender.exe' --background --python tools\simplify_glb_for_placeholder.py
+```
+
+Analyze only:
+
+```powershell
+& 'D:\Softwares\Blender5.1\blender.exe' --background --python tools\simplify_glb_for_placeholder.py -- --analyze-only
 ```
 
 ## OSG Migration Contract

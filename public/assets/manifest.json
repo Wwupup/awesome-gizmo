@@ -36,6 +36,24 @@
       "file": "gizmo-v2-aero.glb",
       "name": "V2 Aerospace Instrument",
       "notes": "Short satin arrows, quiet arc rings, glass corner plane handles."
+    },
+    {
+      "id": "spectator-steampunk-proxy",
+      "file": "Meshy_AI_Steampunk_Explorer_0523120712_texture_proxy.glb",
+      "name": "Steampunk Explorer Spectator Proxy",
+      "notes": "Recommended spectator placeholder: about 26.9k triangles, 1.16 MB."
+    },
+    {
+      "id": "spectator-steampunk-low",
+      "file": "Meshy_AI_Steampunk_Explorer_0523120712_texture_low.glb",
+      "name": "Steampunk Explorer Spectator Low",
+      "notes": "Higher quality placeholder: about 78.2k triangles, 3.26 MB."
+    },
+    {
+      "id": "spectator-steampunk-medium",
+      "file": "Meshy_AI_Steampunk_Explorer_0523120712_texture_medium.glb",
+      "name": "Steampunk Explorer Spectator Medium",
+      "notes": "Nearer-view fallback: about 171k triangles, 6.15 MB."
     }
   ]
 }
